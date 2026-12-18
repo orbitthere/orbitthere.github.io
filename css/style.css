@@ -202,7 +202,7 @@ body {
 .project-title,
 .project-category,
 .project-year {
-    font-family: "mrs-eaves-xl-serif-narrow", serif;
+    font-family: "mrs-eaves-xl-serif-narrow", "Pretendard", serif;
     font-size: 0.9rem;
     padding-left: 6px;
     white-space: nowrap;
@@ -535,6 +535,42 @@ a {
     word-break: keep-all;
 }
 
+/* 프로젝트 키워드 */
+.keyword-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+    white-space: normal;
+}
+
+.keyword {
+    --kw-color: #ff1fd2;
+    --kw-glow: 1px;   /* 빛의 세기: 클수록 넓게 번짐 */
+
+    display: inline-block;
+    padding: 3px 8px 2px;
+    border: 1px solid var(--kw-color);
+    border-radius: 999px;
+    background-color: #fff;
+    color: var(--kw-color);
+    font-size: 0.8rem;
+    line-height: 1;
+
+    text-shadow: 0 0 var(--kw-glow) var(--kw-color);
+    box-shadow: 0 0 calc(var(--kw-glow) + 2px) var(--kw-color),
+                inset 0 0 calc(var(--kw-glow) - 2px) var(--kw-color);
+}
+
+.keyword.is-linked {
+    cursor: pointer;
+}
+
+.keyword.is-linked:hover {
+    background-color: var(--kw-color);
+    color: #fff;
+}
+
 .button-col-6-1,
 .button-col-6-2,
 .cell-2-1,
@@ -577,7 +613,7 @@ a {
 }
 
 .cell-2-1::after {
-    content: "1) graphic + digital, poster, book, and every printed media.";
+    content: "1) form, content, media, and function";
     top: 110%;
     width: 120px;
     white-space: normal;
@@ -589,10 +625,10 @@ a {
 }
 
 .cell-2-2::after {
-    content: "2) all projects on this website are personal projects.";
+    content: "2) embracing the imperfect and the unpolished";
     top: 110%;
     width: 120px;
-    white-space: normal;
+    white-space: pre-line;
     word-break: keep-all;
     text-align: center;
 
@@ -601,7 +637,7 @@ a {
 }
 
 .cell-2-3::after {
-    content: "3) i'm an independent designer, similar to an “independent musician,” who forges an original path in the underground scene based on personal preferences.";
+    content: "3) unmarketable, unserious, childish, lighthearted, unacademic, amateur, and awkward";
     top: 110%;
     width: 120px;
     white-space: normal;
@@ -614,7 +650,7 @@ a {
 
 .cell-2-8::after {
     content: "";
-    background-image: url('/img/profile.svg');
+    background-image: url('/img/profile.gif');
     background-size: cover;
     background-position: center;
 
@@ -753,7 +789,7 @@ a {
     justify-content: center;
     align-items: center;
     z-index: 10000;
-    font-family: "mrs-eaves-xl-serif-narrow", serif !important;
+    font-family: "mrs-eaves-xl-serif-narrow", "Pretendard", serif !important;
     font-size: 0.9rem;
 }
 
@@ -811,6 +847,139 @@ a {
 .menu-item:hover .m-category,
 .menu-item:hover .m-year {
     color: #ffffff !important;
+}
+
+/* 스티커 */
+.sticker {
+    --sticker-size: 145px;
+    --sticker-angle: -10deg;
+    --sticker-top: 4.1%;
+    --sticker-right: 28.5%;
+    --sticker-glow: 1px;
+    --sticker-blur: 2px;
+
+    position: fixed;
+    top: var(--sticker-top);
+    right: var(--sticker-right);
+    width: var(--sticker-size);
+    transform: rotate(var(--sticker-angle));
+    z-index: 400;
+
+    appearance: none;
+    border: 0;
+    background: none;
+    cursor: pointer;
+
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.6s ease, visibility 0.6s;
+}
+
+.sticker img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* 스티커 뒤의 무지개빛 */
+.sticker::before {
+    content: "";
+    position: absolute;
+    inset: calc(var(--sticker-glow) * -0.4);
+    z-index: -1;
+    background: conic-gradient(#ff66f8, #66fffb, #66ff8e, #f4ff88);
+    filter: blur(calc(var(--sticker-glow) * 0.3));
+    animation:
+        sticker-rainbow 6s linear infinite,
+        sticker-sparkle 3s ease-in-out infinite;
+    filter: blur(var(--sticker-blur));
+}
+
+/* 클릭 후 사라지는 상태 */
+.sticker.is-removed {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+@keyframes sticker-rainbow {
+    from { filter: blur(var(--sticker-blur)) hue-rotate(0deg); }
+    to { filter: blur(var(--sticker-blur)) hue-rotate(360deg); }
+}
+
+@keyframes sticker-sparkle {
+
+    0%,
+    100% {
+        opacity: 0.45;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .sticker {
+        display: none;
+    }
+}
+
+.sticker-2 {
+    --sticker-size: 110px;
+    --sticker-angle: 14deg;
+    --sticker-top: 10.5%;
+    --sticker-right: 79.2%;
+    /* 필요하면 --sticker-glow, --sticker-blur도 따로 지정할 수 있습니다 */
+}
+
+/* 스펙트럼 바 */
+.spectrum {
+    /* 여기 값만 바꾸면 됩니다 */
+    --spectrum-top: 16.5%;      /* 위에서부터의 거리 */
+    --spectrum-left: 5%;     /* 왼쪽에서부터의 거리 */
+    --spectrum-angle: -13deg;   /* 기울기: 음수는 반대 방향 */
+    --spectrum-width: 170px;
+    --spectrum-height: 7px;
+    --spectrum-thumb: 16px;   /* 원 버튼 지름 */
+
+    position: fixed;
+    top: var(--spectrum-top);
+    left: var(--spectrum-left);
+    width: var(--spectrum-width);
+    height: var(--spectrum-height);
+    transform: rotate(var(--spectrum-angle));
+    background-color: #fff;
+    border: 1px solid var(--magenta-line);
+    z-index: 450;
+    cursor: pointer;
+    touch-action: none;
+    user-select: none;
+}
+
+.spectrum-thumb {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: var(--spectrum-thumb);
+    height: var(--spectrum-thumb);
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background-color: #fff;
+    border: 1px solid var(--magenta-line);
+    cursor: grab;
+}
+
+.spectrum.is-dragging .spectrum-thumb {
+    cursor: grabbing;
+    transition: none;
+    background-color: var(--magenta-line);
+}
+
+@media screen and (max-width: 768px) {
+    .spectrum {
+        display: none;
+    }
 }
 
 /* 260603 codex가 작성한 mobile */
