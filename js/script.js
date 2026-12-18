@@ -371,12 +371,17 @@ Transition was completed as a halftone pattern and consists of four versions: C,
     const KEYWORD_DEFAULT_COLOR = "#3f3f3f";   // 목록에 없는 키워드의 색
 
     // 현재 프로젝트 뒤에서 같은 키워드가 있는 가장 가까운 프로젝트 찾기
+    // 뒤에 없으면 처음부터 찾아 가장 앞의 프로젝트로 돌아감
     function findNextProjectWithKeyword(word, fromIdx) {
+        const hasWord = (i) => Array.isArray(projects[i].keywords) && projects[i].keywords.includes(word);
+
         for (let i = fromIdx + 1; i < projects.length; i++) {
-            const kws = projects[i].keywords;
-            if (Array.isArray(kws) && kws.includes(word)) return i;
+            if (hasWord(i)) return i;
         }
-        return -1;   // 없으면 -1
+        for (let i = 0; i < fromIdx; i++) {
+            if (hasWord(i)) return i;
+        }
+        return -1;   // 이 키워드가 현재 프로젝트에만 있으면 이동하지 않음
     }
 
     function createKeywordList(keywords, projectIdx) {
