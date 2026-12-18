@@ -52,125 +52,161 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // --- 4. 프로젝트 데이터 시작 ---
-    const projects = [
-        {
-            title: "it is all just style_3",
+    const projects = [{
+            title: "post syntax poster 7",
             category: "personal project, poster",
             year: "2026",
-            desc: `It is all just style is a poster project which expresses my comprehensive thoughts on graphic design. 
+            keywords: ["form+content+media"], 
+            desc: `post syntax poster is a poster project that experiments with graphic design’s fundamental elements, namely form, content, and media, and the relationships between them. 
 
-The theme of the posters is design and style, and the inherent elements within graphic design become the main graphic. Each poster develops the fundamental idea behind the project by applying various styles to the same text each time. The text is continuously added, and the hierarchy of the content changes depending on the styles.
-            
-The decorations that hide the text are inspired by Roland Barthes' concept of "geno-song."            
+Each poster develops the thinking that underlies the series through the process of representing the same text in a different form. Text is continuously added, and the role of content shifts according to the purpose of form. The pure design elements that make up the posters take precedence over content in the hierarchy.
+        
+The decorations that obscure the text are inspired by Roland Barthes's concept of the "geno-song."        
 
 (~˘▾˘)~ ♥ ~(˘▾˘~)
 
-<span class="ko-text">It is all just style은 그래픽 디자인에 관한 나의 생각을 총체적으로 표현하는 포스터 작업이다.</span>
+<span class="ko-text">post syntax poster는 내용, 형태, 매체라는 그래픽 디자인의 기본 요소와 그들의 관계를 다루는 포스터 실험이다.</span>
 
-<span class="ko-text">포스터의 주제는 디자인과 스타일이며, 그래픽 디자인 내부에서 발생한 요소가 주인공이 된다. 각각의 포스터는 동일한 텍스트에 여러 스타일을 적용해서 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며 스타일에 따라 내용의 위계가 달라진다.</span>
-            
+<span class="ko-text">각각의 포스터는 동일한 텍스트를 다른 형태로 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며, 형태의 목적에 따라 내용의 역할도 지속적으로 달라진다. 포스터를 구성하는 순수 디자인 요소는 내용에 앞서는 위계를 가진다.</span>
+        
+<span class="ko-text">글자를 가리는 장식은 롤랑 바르트의 제노-노래(geno-song)의 개념에 착안한다.</span>`,
+            media: ["/img/styleposter/style_7-1.jpg", "/img/styleposter/style_7-2.jpg", "/img/styleposter/style_7-3.jpg"],
+        },
+        {
+            title: "post syntax poster 6",
+            category: "personal project, poster",
+            year: "2026",
+            keywords: ["form+content+media"], 
+            desc: `post syntax poster is a poster project that experiments with graphic design’s fundamental elements, namely form, content, and media, and the relationships between them. 
+
+Each poster develops the thinking that underlies the series through the process of representing the same text in a different form. Text is continuously added, and the role of content shifts according to the purpose of form. The pure design elements that make up the posters take precedence over content in the hierarchy.
+        
+The decorations that obscure the text are inspired by Roland Barthes's concept of the "geno-song."        
+
+(~˘▾˘)~ ♥ ~(˘▾˘~)
+
+<span class="ko-text">post syntax poster는 내용, 형태, 매체라는 그래픽 디자인의 기본 요소와 그들의 관계를 다루는 포스터 실험이다.</span>
+
+<span class="ko-text">각각의 포스터는 동일한 텍스트를 다른 형태로 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며, 형태의 목적에 따라 내용의 역할도 지속적으로 달라진다. 포스터를 구성하는 순수 디자인 요소는 내용에 앞서는 위계를 가진다.</span>
+        
+<span class="ko-text">글자를 가리는 장식은 롤랑 바르트의 제노-노래(geno-song)의 개념에 착안한다.</span>`,
+            media: ["/img/styleposter/style_6-1.jpg", "/img/styleposter/style_6-2.jpg"],
+        },
+        {
+            title: "post syntax poster 5",
+            category: "personal project, poster",
+            year: "2026",
+            keywords: ["form+content+media"], 
+            desc: `post syntax poster is a poster project that experiments with graphic design’s fundamental elements, namely form, content, and media, and the relationships between them. 
+
+Each poster develops the thinking that underlies the series through the process of representing the same text in a different form. Text is continuously added, and the role of content shifts according to the purpose of form. The pure design elements that make up the posters take precedence over content in the hierarchy.
+        
+The decorations that obscure the text are inspired by Roland Barthes's concept of the "geno-song."        
+
+(~˘▾˘)~ ♥ ~(˘▾˘~)
+
+<span class="ko-text">post syntax poster는 내용, 형태, 매체라는 그래픽 디자인의 기본 요소와 그들의 관계를 다루는 포스터 실험이다.</span>
+
+<span class="ko-text">각각의 포스터는 동일한 텍스트를 다른 형태로 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며, 형태의 목적에 따라 내용의 역할도 지속적으로 달라진다. 포스터를 구성하는 순수 디자인 요소는 내용에 앞서는 위계를 가진다.</span>
+        
+<span class="ko-text">글자를 가리는 장식은 롤랑 바르트의 제노-노래(geno-song)의 개념에 착안한다.</span>`,
+            media: ["/img/styleposter/style_5-1.jpg", "/img/styleposter/style_5-2.jpg", "/img/styleposter/style_5-3.jpg"],
+        },
+        {
+            title: "post syntax poster 4",
+            category: "personal project, poster",
+            year: "2026",
+            keywords: ["form+content+media"], 
+            desc: `post syntax poster is a poster project that experiments with graphic design’s fundamental elements, namely form, content, and media, and the relationships between them. 
+
+Each poster develops the thinking that underlies the series through the process of representing the same text in a different form. Text is continuously added, and the role of content shifts according to the purpose of form. The pure design elements that make up the posters take precedence over content in the hierarchy.
+        
+The decorations that obscure the text are inspired by Roland Barthes's concept of the "geno-song."        
+
+(~˘▾˘)~ ♥ ~(˘▾˘~)
+
+<span class="ko-text">post syntax poster는 내용, 형태, 매체라는 그래픽 디자인의 기본 요소와 그들의 관계를 다루는 포스터 실험이다.</span>
+
+<span class="ko-text">각각의 포스터는 동일한 텍스트를 다른 형태로 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며, 형태의 목적에 따라 내용의 역할도 지속적으로 달라진다. 포스터를 구성하는 순수 디자인 요소는 내용에 앞서는 위계를 가진다.</span>
+        
+<span class="ko-text">글자를 가리는 장식은 롤랑 바르트의 제노-노래(geno-song)의 개념에 착안한다.</span>`,
+            media: ["/img/styleposter/style_4-1.jpg", "/img/styleposter/style_4-2.jpg"],
+        },
+        {
+            title: "post syntax poster 3",
+            category: "personal project, poster",
+            year: "2026",
+            keywords: ["form+content+media"], 
+            desc: `post syntax poster is a poster project that experiments with graphic design’s fundamental elements, namely form, content, and media, and the relationships between them. 
+
+Each poster develops the thinking that underlies the series through the process of representing the same text in a different form. Text is continuously added, and the role of content shifts according to the purpose of form. The pure design elements that make up the posters take precedence over content in the hierarchy.
+        
+The decorations that obscure the text are inspired by Roland Barthes's concept of the "geno-song."        
+
+(~˘▾˘)~ ♥ ~(˘▾˘~)
+
+<span class="ko-text">post syntax poster는 내용, 형태, 매체라는 그래픽 디자인의 기본 요소와 그들의 관계를 다루는 포스터 실험이다.</span>
+
+<span class="ko-text">각각의 포스터는 동일한 텍스트를 다른 형태로 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며, 형태의 목적에 따라 내용의 역할도 지속적으로 달라진다. 포스터를 구성하는 순수 디자인 요소는 내용에 앞서는 위계를 가진다.</span>
+        
 <span class="ko-text">글자를 가리는 장식은 롤랑 바르트의 제노-노래(geno-song)의 개념에 착안한다.</span>`,
             media: ["/img/styleposter/style_3-1.jpg", "/img/styleposter/style_3-2.jpg"],
         },
         {
-            title: "it is all just style_2",
+            title: "post syntax poster 2",
             category: "personal project, poster",
             year: "2026",
-            desc: `It is all just style is a poster project which expresses my comprehensive thoughts on graphic design. 
+            keywords: ["form+content+media"], 
+            desc: `post syntax poster is a poster project that experiments with graphic design’s fundamental elements, namely form, content, and media, and the relationships between them. 
 
-The theme of the posters is design and style, and the inherent elements within graphic design become the main graphic. Each poster develops the fundamental idea behind the project by applying various styles to the same text each time. The text is continuously added, and the hierarchy of the content changes depending on the styles.
-            
-The decorations that hide the text are inspired by Roland Barthes' concept of "geno-song."            
+Each poster develops the thinking that underlies the series through the process of representing the same text in a different form. Text is continuously added, and the role of content shifts according to the purpose of form. The pure design elements that make up the posters take precedence over content in the hierarchy.
+        
+The decorations that obscure the text are inspired by Roland Barthes's concept of the "geno-song."        
 
 (~˘▾˘)~ ♥ ~(˘▾˘~)
 
-<span class="ko-text">It is all just style은 그래픽 디자인에 관한 나의 생각을 총체적으로 표현하는 포스터 작업이다.</span>
+<span class="ko-text">post syntax poster는 내용, 형태, 매체라는 그래픽 디자인의 기본 요소와 그들의 관계를 다루는 포스터 실험이다.</span>
 
-<span class="ko-text">포스터의 주제는 디자인과 스타일이며, 그래픽 디자인 내부에서 발생한 요소가 주인공이 된다. 각각의 포스터는 동일한 텍스트에 여러 스타일을 적용해서 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며 스타일에 따라 내용의 위계가 달라진다.</span>
-            
+<span class="ko-text">각각의 포스터는 동일한 텍스트를 다른 형태로 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며, 형태의 목적에 따라 내용의 역할도 지속적으로 달라진다. 포스터를 구성하는 순수 디자인 요소는 내용에 앞서는 위계를 가진다.</span>
+        
 <span class="ko-text">글자를 가리는 장식은 롤랑 바르트의 제노-노래(geno-song)의 개념에 착안한다.</span>`,
             media: ["/img/styleposter/style_2-1.jpg", "/img/styleposter/style_2-2.jpg", "/img/styleposter/style_2-3.jpg", "/img/styleposter/style_2-4.jpg"],
         },
         {
-            title: "it is all just style_1",
+            title: "post syntax poster 1",
             category: "personal project, poster",
             year: "2026",
-            desc: `It is all just style is a poster project which expresses my comprehensive thoughts on graphic design. 
+            keywords: ["form+content+media"], 
+            desc: `post syntax poster is a poster project that experiments with graphic design’s fundamental elements, namely form, content, and media, and the relationships between them. 
 
-The theme of the posters is design and style, and the inherent elements within graphic design become the main graphic. Each poster develops the fundamental idea behind the project by applying various styles to the same text each time. The text is continuously added, and the hierarchy of the content changes depending on the styles.
-            
-The decorations that hide the text are inspired by Roland Barthes' concept of "geno-song."            
+Each poster develops the thinking that underlies the series through the process of representing the same text in a different form. Text is continuously added, and the role of content shifts according to the purpose of form. The pure design elements that make up the posters take precedence over content in the hierarchy.
+        
+The decorations that obscure the text are inspired by Roland Barthes's concept of the "geno-song."        
 
 (~˘▾˘)~ ♥ ~(˘▾˘~)
 
-<span class="ko-text">It is all just style은 그래픽 디자인에 관한 나의 생각을 총체적으로 표현하는 포스터 작업이다.</span>
+<span class="ko-text">post syntax poster는 내용, 형태, 매체라는 그래픽 디자인의 기본 요소와 그들의 관계를 다루는 포스터 실험이다.</span>
 
-<span class="ko-text">포스터의 주제는 디자인과 스타일이며, 그래픽 디자인 내부에서 발생한 요소가 주인공이 된다. 각각의 포스터는 동일한 텍스트에 여러 스타일을 적용해서 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며 스타일에 따라 내용의 위계가 달라진다.</span>
-            
+<span class="ko-text">각각의 포스터는 동일한 텍스트를 다른 형태로 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며, 형태의 목적에 따라 내용의 역할도 지속적으로 달라진다. 포스터를 구성하는 순수 디자인 요소는 내용에 앞서는 위계를 가진다.</span>
+        
 <span class="ko-text">글자를 가리는 장식은 롤랑 바르트의 제노-노래(geno-song)의 개념에 착안한다.</span>`,
             media: ["/img/styleposter/style_1-1.jpg", "/img/styleposter/style_1-2.jpg"],
         },
         {
-            title: "Public Design Walk",
-            category: "personal project, exhibition",
-            year: "2025",
-            desc: `Public Design Walk is an exhibition project that showcases two projects, “Iconic Icon” and “Illegal Area”. It is a permanent exhibition taking place in Jongno-gu, Seoul.
+            title: "promotion images",
+            category: "personal project, digital",
+            year: "2026",
+            keywords: ["style"], 
+            desc: `promotion images is a series of promotional images that examines graphic design’s media and textures in the digital environment, extracting the characteristics of the styles used in K-pop and reinterpreting them. 
 
-The aim was to move beyond the limited audiences who are able to access exhibition information and visit design exhibitions, and plan an exhibition that engages diverse, random audiences. Developing the two preceding projects on street-based participation, I therefore explored their potential to evolve into an exhibition. In order to create a street exhibition, the area was specifically limited to Jongno-gu in Seoul, where the works were attached.
-            
-I created digital posters and a catalogue to promote the exhibition. The contracts featured on the poster declares that this work is not merely a personal project by the designer, but an “official design work” that underwent an officially approval process similar to that for a commissioned project.
-             
-(~˘▾˘)~ ♥ ~(˘▾˘~)
-
-<span class="ko-text">Public Design Walk는 Iconic Icon과 Illegal Area 두 개의 프로젝트를 서울 종로구에서 선보이는 전시 프로젝트다.</span> 
-
-<span class="ko-text">디자인에 관심을 갖고 전시의 정보를 접할 수 있는 한정된 관객만이 갤러리를 찾는 기존의 디자인 전시를 벗어나, 다양한 층의 관객을 만나는 전시를 기획하고자 하는 욕구가 있었다. 그렇기에 디자이너의 사회 참여에 관련된 앞선 두 프로젝트를 진행하는 과정에서 전시로 이어질 가능성을 염두에 두었고, 거리 전시를 만들고자 서울의 종로구로 구역을 한정지어 작업물을 부착했다.</span> 
-
-<span class="ko-text">그리고 이를 선전하는 디지털 포스터와 도록을 만들었다. 포스터에 들어간 계약서는 이 작업물이 디자이너의 개인 프로젝트에 그치지 않고 사회 내부의 요청에 응답하는, 수주와 비슷한 승인의 과정을 거친 공식 디자인 작업물임을 암시하는 개체다.</span>
-`,
-            media: ["/img/pdw/pdw_1.jpg", "/img/pdw/pdw_2.jpg", "/img/pdw/pdw_3.jpg", "/img/pdw/pdw_4.jpg", "/img/pdw/pdw_5.jpg", "/img/pdw/pdw_6.jpg"]
-        },
-        {
-            title: "Iconic Icon",
-            category: "personal project, sticker",
-            year: "2025",
-            desc: `Iconic Icon started as a project exploring how design can operate on its own by treating social demands as the client, and searching for the right methods and media to respond to them.
-            
-Icons (more precisely, symbols) are a powerful visual language. They communicate messages and nuances without words. In Iconic Icon, I use the intuitive impact of icons to speak against hatred by responding to problems embedded in our social climate and the inherent demand to resolve them. 
-Moving beyond design exhibitions limited to curated audiences in white cubes, the project intends its design output to meet random passersby on the street.
-            
-The first theme is “Hatred-blocking Icons.” Four types of icon stickers were directly applied to hateful materials found on the street. You can spot them scattered throughout the streets of Jongno-gu, Seoul.
+All the images share the same text, but the styles in which it is expressed varies from images to image.                    
 
 (~˘▾˘)~ ♥ ~(˘▾˘~)
 
-<span class="ko-text">Iconic Icon은 사회의 요청을 클라이언트 삼아 디자인이 스스로 기능하는 방법과 매체를 찾는 중에 시작된 프로젝트다.</span>
+<span class="ko-text">promotion images는 디지털 환경에서 그래픽 디자인의 매체와 질감을 탐구하고, 케이팝에서 사용하는 스타일의 특성을 추출하여 재해석하는 홍보용 이미지다.</span>
 
-<span class="ko-text">아이콘(정확히는 심볼)은 글자 없이 메세지와 뉘앙스를 전달할 수 있는 강력한 시각 언어다. Iconic Icon에서는 아이콘의 즉각적인 전달력을 통해 혐오에 반대해야 한다고 말하며, 이는 디자이너로서 사회에 내재한 문제와 이를 해결하라는 잠재적인 수요에 응하는 행위다. 또한 디자인의 결과물이 정제된 환경 속 선별된 관객이 아닌, 거리를 걷는 무작위의 대중과 만나게 한다.</span>
-            
-<span class="ko-text">첫번째 주제는 혐오를 가리는 아이콘이다. 거리에 붙은 혐오 게시글 위에 4종의 아이콘 스티커를 붙여 가린다. 종로구 거리 곳곳에서 스티커를 발견할 수 있다.</span>`,
-            media: ["/img/iconicicon/icon_1.jpg", "/img/iconicicon/icon_2.jpg", "/img/iconicicon/icon_3.jpg", "/img/iconicicon/icon_4.jpg"],
-            //--- link: "iconicicon.html",
-            //--- icon: "/img/icon/iconic_icon.svg",
-            //--- linkMsg: "essay"
-        },
-        {
-            title: "Illegal Area",
-            category: "personal project, sticker",
-            year: "2025",
-            desc: `Illegal Area is a street-based project that identifies public spaces where graphics can physically intervene, designates them as “Illegal Area”, and then attaches stickers reproducing the visual styles found within those areas.
-
-While exploring ways to engage with the urban landscape through graphics, I began by analyzing the graphics already present on the streets.
-            
-The project was structured around two themes: "Orderly Illegal Zones" and "Disorderly Illegal Zones." I produced stickers that capture the distinct style of each zone and applied them to their respective locations.
-
-(~˘▾˘)~ ♥ ~(˘▾˘~)
-
-<span class="ko-text">Illegal area는 공공장소에서 그래픽이 물리적으로 침투할 수 있는 영역을 찾아 범법구역으로 규정하고, 범법구역 내의 스타일을 재현해서 디자인 매체를 부착하는 길거리 기반 프로젝트다.</span>
-
-<span class="ko-text">그래픽으로 거리 조경에 참여할 방안을 모색하던 중, 이미 조성된 거리의 그래픽을 분석해보자는 의도로 시작했다.</span>
-
-<span class="ko-text">질서가 있는 범법구역과 무질서한 법법구역, 두 범법구역의 스타일을 추출한 두 개의 스티커를 제작해서 각각 해당하는 구역에 부착했다. 종로구 거리 곳곳에서 스티커를 발견할 수 있다.</span>`,
-            media: ["/img/illegal/illegal_1.jpg", "/img/illegal/illegal_2.jpg", "/img/illegal/illegal_3.jpg"]
+<span class="ko-text">모든 이미지가 공유하는 텍스트의 내용은 동일하며, 이를 표현하는 스타일은 달라진다.</span>`,
+            media: ["/img/promotion/promotion_1.jpg", "/img/promotion/promotion_2.jpg","/img/promotion/promotion_3.jpg","/img/promotion/promotion_4.jpg","/img/promotion/promotion_5.jpg","/img/promotion/promotion_6.jpg","/img/promotion/promotion_7.jpg","/img/promotion/promotion_8.jpg", "/img/promotion/promotion_9.jpg", "/img/promotion/promotion_10.jpg"]
         },
         {
             title: "No surfing club",
@@ -198,6 +234,7 @@ As a designer who produces content firsthand, I see No Surfing Club as an experi
             title: "meta-Canvas",
             category: "personal project, digital",
             year: "2025",
+            keywords: ["hierarchy"], 
             desc: `meta-Canvas is a project that visualizes the hierarchies emerging between various graphic design media. The work comprises both essays which serve as commentaries and symbolic images. This project was made to be optimized for the Instagram format.
 
 The first series defines the distinct characteristics of design as it materialized in digital or printed media. This inquiry began during a social media-based project, where the rapid consumption of digital works led me to doubt my identity as a designer. The project started from the idea that producing designs for print is a privilege reserved for a few designers.
@@ -215,21 +252,6 @@ Moving forward, the project will continue to examine hierarchies within design t
             //--- link: "metacanvas.html",
             //--- icon: "/img/icon/meta_icon.svg",
             //--- linkMsg: "essay"
-        },
-        {
-            title: "Receipt as media",
-            category: "personal project, book",
-            year: "2025",
-            desc: `Receipt as media is a work that regards the common receipt encountered in daily life as a design media, analyzing its inherent layout and typesetting to reassemble it into a book.
-
-I layered new graphics and text over the original printed elements of collected receipts while strictly maintaining their existing margins. My objective was to examine the narratives generated by the media’s inherent properties, such as its fixed layouts, white space, and varying type sizes.
-
-(~˘▾˘)~ ♥ ~(˘▾˘~)
-
-<span class="ko-text">Receipt as media는 일상에서 자주 마주치는 출력물인 영수증을 하나의 디자인 매체로 보고, 영수증의 디자인적 요소인 레이아웃과 조판을 분석해 다시 책으로 엮은 작업이다.</span>
-
-<span class="ko-text">수집한 영수증에 출력된 글자 위에 새로운 그래픽과 글을 배치했다. 마진도 그대로 유지했다. 영수증에 내재되어 있는 레이아웃, 여백과 글씨의 크기 등이 자아내는 내용을 보려 했다.</span>`,
-            media: ["/img/receipt/receipt_1.jpg", "/img/receipt/receipt_2.jpg", "/img/receipt/receipt_3.jpg", "/img/receipt/receipt_4.jpg"]
         },
         {
             title: "Invisible visible",
@@ -277,6 +299,7 @@ Transition was completed as a halftone pattern and consists of four versions: C,
             title: "Form follows texture",
             category: "personal project, poster",
             year: "2024",
+            keywords: ["form+content+media"], 
             desc: `Form follows texture is a project that explores digital textures to design objects that evoke the sensation of visual tactility. In the digital realm, any flat image can instantly transform into a texture, connecting these textures to form shapes.
            
 (~˘▾˘)~ ♥ ~(˘▾˘~)
@@ -285,6 +308,17 @@ Transition was completed as a halftone pattern and consists of four versions: C,
 
 <span class="ko-text">디지털 환경에서는 모든 평면 이미지가 곧바로 질감이 될 수 있다는 점에 착안하여 탐구를 시작했다. 자연환경에서 재현할 수 없는 6가지 질감을 주제로 촉각을 자극하는 형태를 생성했다.</span>`,
             media: ["/img/fft/fft_1.jpg", "/img/fft/fft_2.jpg", "/img/fft/fft_3.jpg", "/img/fft/fft_4.jpg"]
+        },
+        {
+            title: "Soul Digital",
+            category: "personal project, SNS",
+            year: "2025",
+            keywords: ["style"], 
+            desc: `(~˘▾˘)~ ♥ ~(˘▾˘~)`,
+            media: ["/img/souldigital/souldigital_0.jpg", "/img/souldigital/souldigital_1.jpg", "/img/souldigital/souldigital_2.jpg", "https://player.vimeo.com/video/1169305293?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479", "/img/souldigital/souldigital_4.jpg", "/img/souldigital/souldigital_5.jpg"],
+            link: "https://www.instagram.com/souldigital.official",
+            icon: "/img/icon/souldigital_icon.svg",
+            linkMsg: "sns"
         },
         {
             title: "Spaceship",
@@ -325,6 +359,48 @@ Transition was completed as a halftone pattern and consists of four versions: C,
 
         el.classList.add(className);
         return el;
+    }
+
+    // --- 프로젝트 키워드 ---
+    // 키워드별 색: 키워드를 추가하거나 이름을 바꾸려면 여기만 수정하면 됩니다
+    const KEYWORD_COLORS = {
+        "form+content+media": "#ff0b9c",   // 마젠타
+        "style": "#2c82ff",   // 블루
+        "hierarchy": "#c445ff"    // 퍼플
+    };
+    const KEYWORD_DEFAULT_COLOR = "#3f3f3f";   // 목록에 없는 키워드의 색
+
+    // 현재 프로젝트 뒤에서 같은 키워드가 있는 가장 가까운 프로젝트 찾기
+    function findNextProjectWithKeyword(word, fromIdx) {
+        for (let i = fromIdx + 1; i < projects.length; i++) {
+            const kws = projects[i].keywords;
+            if (Array.isArray(kws) && kws.includes(word)) return i;
+        }
+        return -1;   // 없으면 -1
+    }
+
+    function createKeywordList(keywords, projectIdx) {
+        if (!Array.isArray(keywords) || keywords.length === 0) return null;
+
+        const list = document.createElement('div');
+        list.className = 'keyword-list';
+
+        keywords.forEach((word) => {
+            const tag = document.createElement('span');
+            tag.className = 'keyword';
+            tag.textContent = word;
+            tag.style.setProperty('--kw-color', KEYWORD_COLORS[word] || KEYWORD_DEFAULT_COLOR);
+
+            const nextIdx = findNextProjectWithKeyword(word, projectIdx);
+            if (nextIdx !== -1) {
+                tag.classList.add('is-linked');
+                tag.addEventListener('click', () => scrollToProject(nextIdx));
+            }
+
+            list.appendChild(tag);
+        });
+
+        return list;
     }
 
     // --- 6. 이미지/영상/Vimeo 초기화 ---
@@ -371,141 +447,150 @@ Transition was completed as a halftone pattern and consists of four versions: C,
     }
 
     // --- 7. 모바일 전용 프로젝트 피드 ---
-function createMobileProjectFeed() {
-    if (!mobileProjectFeed || mobileProjectFeed.dataset.ready === 'true') return;
+    function createMobileProjectFeed() {
+        if (!mobileProjectFeed || mobileProjectFeed.dataset.ready === 'true') return;
 
-    // [요청 2] 모바일 버전에서 홈페이지의 배경색이 노란색, 초록색, 하늘색 중 하나로 랜덤 설정
-    if (isMobile()) {
-        const colors = ['#fdffde', '#edffdc', '#e1fffb']; // 각각 노란색(--bg-yellow), 초록색(--bg-green), 하늘색(--bg-blue)의 값
-        const randomColor = colors[Math.floor(Math.random() * colors.length)];
-        
-        // CSS 미디어 쿼리 내에서 #fff로 강제 지정되어 있는 주요 컨테이너 요소들의 배경색을 한 번에 변경
-        document.querySelectorAll('html, body, .grid-container, .main-content, .mobile-project-feed').forEach(el => {
-            el.style.backgroundColor = randomColor;
+        // [요청 2] 모바일 버전에서 홈페이지의 배경색이 노란색, 초록색, 하늘색 중 하나로 랜덤 설정
+        if (isMobile()) {
+            const colors = ['#fdffde', '#edffdc', '#e1fffb']; // 각각 노란색(--bg-yellow), 초록색(--bg-green), 하늘색(--bg-blue)의 값
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+
+            // CSS 미디어 쿼리 내에서 #fff로 강제 지정되어 있는 주요 컨테이너 요소들의 배경색을 한 번에 변경
+            document.querySelectorAll('html, body, .grid-container, .main-content, .mobile-project-feed').forEach(el => {
+                el.style.backgroundColor = randomColor;
+            });
+
+            createMobileNavButtons();
+        }
+
+        projects.forEach((project, idx) => {
+            const section = document.createElement('article');
+            section.className = 'mobile-project';
+            section.id = `project-${idx + 1}`;
+            section.dataset.projectIdx = idx;
+
+            // [요청 1] 기존의 project.media[0]만 가져오던 방식에서 모든 이미지가 순서대로 노출되도록 변경
+            if (project.media && project.media.length > 0) {
+                project.media.forEach(mediaItem => {
+                    const mediaWrap = document.createElement('div');
+                    mediaWrap.className = 'mobile-project-media-wrap mobile-reveal';
+                    mediaWrap.appendChild(createProjectMediaElement(mediaItem, 'mobile-project-media'));
+                    section.appendChild(mediaWrap);
+                });
+            }
+
+            const textWrap = document.createElement('div');
+            textWrap.className = 'mobile-project-text mobile-reveal';
+
+            const title = document.createElement('h2');
+            title.className = 'mobile-project-title';
+            title.textContent = project.title;
+
+            const category = document.createElement('div');
+            category.className = 'mobile-project-category';
+            category.textContent = project.category;
+
+            const year = document.createElement('div');
+            year.className = 'mobile-project-year';
+            year.textContent = project.year;
+
+            const desc = document.createElement('div');
+            desc.className = 'mobile-project-description';
+            desc.innerHTML = project.desc || '';
+
+            const keywordList = createKeywordList(project.keywords, idx);
+            if (keywordList) desc.prepend(keywordList);
+
+            textWrap.appendChild(title);
+            textWrap.appendChild(category);
+            textWrap.appendChild(year);
+            textWrap.appendChild(desc);
+
+            // 미디어 요소들이 순서대로 위에 쌓인 후, 텍스트 설명 정보가 하단에 위치하도록 정렬
+            section.appendChild(textWrap);
+            mobileProjectFeed.appendChild(section);
         });
 
-        createMobileNavButtons();
+        mobileProjectFeed.dataset.ready = 'true';
+        initMobileRevealObserver();
     }
 
-    projects.forEach((project, idx) => {
-        const section = document.createElement('article');
-        section.className = 'mobile-project';
-        section.id = `project-${idx + 1}`;
-        section.dataset.projectIdx = idx;
+    // 모바일 화살표 내비게이션 기능 함수 (웹 버전 스타일 이미지 적용)
+    function createMobileNavButtons() {
+        // 중복 생성 방지
+        if (document.querySelector('.mobile-nav-btn')) return;
 
-        // [요청 1] 기존의 project.media[0]만 가져오던 방식에서 모든 이미지가 순서대로 노출되도록 변경
-        if (project.media && project.media.length > 0) {
-            project.media.forEach(mediaItem => {
-                const mediaWrap = document.createElement('div');
-                mediaWrap.className = 'mobile-project-media-wrap mobile-reveal';
-                mediaWrap.appendChild(createProjectMediaElement(mediaItem, 'mobile-project-media'));
-                section.appendChild(mediaWrap);
+        // 1. 이전 프로젝트 버튼 (arrow_1.png)
+        const prevBtn = document.createElement('div');
+        prevBtn.className = 'circular-button mobile-nav-btn prev';
+        prevBtn.setAttribute('aria-label', 'Previous project');
+
+        const prevImg = document.createElement('img');
+        prevImg.className = 'arrow';
+        prevImg.src = '/img/button_arrow/arrow_1.png';
+        prevImg.alt = '';
+        prevBtn.appendChild(prevImg);
+
+        // 2. 다음 프로젝트 버튼 (arrow_2.png)
+        const nextBtn = document.createElement('div');
+        nextBtn.className = 'circular-button mobile-nav-btn next';
+        nextBtn.setAttribute('aria-label', 'Next project');
+
+        const nextImg = document.createElement('img');
+        nextImg.className = 'arrow';
+        nextImg.src = '/img/button_arrow/arrow_2.png';
+        nextImg.alt = '';
+        nextBtn.appendChild(nextImg);
+
+        let currentIdx = 0;
+
+        // 현재 스크롤 위치에서 가장 가까운 프로젝트 인덱스 구하기
+        const updateCurrentIndex = () => {
+            const mobileProjects = document.querySelectorAll('.mobile-project');
+            let closestIdx = 0;
+            let minDistance = Infinity;
+
+            mobileProjects.forEach((proj, idx) => {
+                const rect = proj.getBoundingClientRect();
+                const distance = Math.abs(rect.top);
+                if (distance < minDistance) {
+                    minDistance = distance;
+                    closestIdx = idx;
+                }
             });
-        }
+            currentIdx = closestIdx;
+        };
 
-        const textWrap = document.createElement('div');
-        textWrap.className = 'mobile-project-text mobile-reveal';
-
-        const title = document.createElement('h2');
-        title.className = 'mobile-project-title';
-        title.textContent = project.title;
-
-        const category = document.createElement('div');
-        category.className = 'mobile-project-category';
-        category.textContent = project.category;
-
-        const year = document.createElement('div');
-        year.className = 'mobile-project-year';
-        year.textContent = project.year;
-
-        const desc = document.createElement('div');
-        desc.className = 'mobile-project-description';
-        desc.innerHTML = project.desc || '';
-
-        textWrap.appendChild(title);
-        textWrap.appendChild(category);
-        textWrap.appendChild(year);
-        textWrap.appendChild(desc);
-
-        // 미디어 요소들이 순서대로 위에 쌓인 후, 텍스트 설명 정보가 하단에 위치하도록 정렬
-        section.appendChild(textWrap);
-        mobileProjectFeed.appendChild(section);
-    });
-
-    mobileProjectFeed.dataset.ready = 'true';
-    initMobileRevealObserver();
-}
-
-// 모바일 화살표 내비게이션 기능 함수 (웹 버전 스타일 이미지 적용)
-function createMobileNavButtons() {
-    // 중복 생성 방지
-    if (document.querySelector('.mobile-nav-btn')) return;
-
-    // 1. 이전 프로젝트 버튼 (arrow_1.png)
-    const prevBtn = document.createElement('div');
-    prevBtn.className = 'circular-button mobile-nav-btn prev';
-    prevBtn.setAttribute('aria-label', 'Previous project');
-    
-    const prevImg = document.createElement('img');
-    prevImg.className = 'arrow';
-    prevImg.src = '/img/button_arrow/arrow_1.png';
-    prevImg.alt = '';
-    prevBtn.appendChild(prevImg);
-
-    // 2. 다음 프로젝트 버튼 (arrow_2.png)
-    const nextBtn = document.createElement('div');
-    nextBtn.className = 'circular-button mobile-nav-btn next';
-    nextBtn.setAttribute('aria-label', 'Next project');
-    
-    const nextImg = document.createElement('img');
-    nextImg.className = 'arrow';
-    nextImg.src = '/img/button_arrow/arrow_2.png';
-    nextImg.alt = '';
-    nextBtn.appendChild(nextImg);
-
-    let currentIdx = 0;
-
-    // 현재 스크롤 위치에서 가장 가까운 프로젝트 인덱스 구하기
-    const updateCurrentIndex = () => {
-        const mobileProjects = document.querySelectorAll('.mobile-project');
-        let closestIdx = 0;
-        let minDistance = Infinity;
-        
-        mobileProjects.forEach((proj, idx) => {
-            const rect = proj.getBoundingClientRect();
-            const distance = Math.abs(rect.top);
-            if (distance < minDistance) {
-                minDistance = distance;
-                closestIdx = idx;
+        // 이전 버튼 클릭 이벤트
+        prevBtn.addEventListener('click', () => {
+            updateCurrentIndex();
+            if (currentIdx > 0) {
+                currentIdx--;
+                const target = document.getElementById(`project-${currentIdx + 1}`);
+                if (target) target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
             }
         });
-        currentIdx = closestIdx;
-    };
 
-    // 이전 버튼 클릭 이벤트
-    prevBtn.addEventListener('click', () => {
-        updateCurrentIndex();
-        if (currentIdx > 0) {
-            currentIdx--;
-            const target = document.getElementById(`project-${currentIdx + 1}`);
-            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-    });
+        // 다음 버튼 클릭 이벤트
+        nextBtn.addEventListener('click', () => {
+            updateCurrentIndex();
+            const mobileProjects = document.querySelectorAll('.mobile-project');
+            if (currentIdx < mobileProjects.length - 1) {
+                currentIdx++;
+                const target = document.getElementById(`project-${currentIdx + 1}`);
+                if (target) target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
 
-    // 다음 버튼 클릭 이벤트
-    nextBtn.addEventListener('click', () => {
-        updateCurrentIndex();
-        const mobileProjects = document.querySelectorAll('.mobile-project');
-        if (currentIdx < mobileProjects.length - 1) {
-            currentIdx++;
-            const target = document.getElementById(`project-${currentIdx + 1}`);
-            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-    });
-
-    document.body.appendChild(prevBtn);
-    document.body.appendChild(nextBtn);
-}
+        document.body.appendChild(prevBtn);
+        document.body.appendChild(nextBtn);
+    }
 
     function initMobileRevealObserver() {
         if (!mobileProjectFeed) return;
@@ -644,6 +729,11 @@ function createMobileNavButtons() {
         if (elYear) elYear.textContent = data.year;
         if (elDesc) elDesc.innerHTML = data.desc || '';
 
+        if (elDesc) {
+            const keywordList = createKeywordList(data.keywords, index);
+            if (keywordList) elDesc.prepend(keywordList);
+        }
+
         if (elCurrentNum) elCurrentNum.textContent = (index + 1).toString().padStart(2, '0');
         if (elTotalNum) elTotalNum.textContent = projects.length.toString().padStart(2, '0');
 
@@ -687,7 +777,10 @@ function createMobileNavButtons() {
             if (!target) return;
             lastProjectIndex = index;
             updateProjectText(index);
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
             return;
         }
 
@@ -695,7 +788,10 @@ function createMobileNavButtons() {
         if (!wrappers[index] || !imgScrollWrapper) return;
         let offset = 0;
         for (let i = 0; i < index; i++) offset += wrappers[i].offsetWidth;
-        imgScrollWrapper.scrollTo({ left: offset, behavior: 'smooth' });
+        imgScrollWrapper.scrollTo({
+            left: offset,
+            behavior: 'smooth'
+        });
     };
 
     // --- 12. 메뉴 오버레이 생성 로직 ---
@@ -755,6 +851,86 @@ function createMobileNavButtons() {
                 if (event.target === menuOverlay) closeMenuOverlay();
             });
         }
+    }
+
+    // --- 스티커 클릭 시 사라짐 (여러 개 지원) ---
+    function initSticker() {
+        document.querySelectorAll('.sticker').forEach((sticker) => {
+            sticker.addEventListener('click', () => sticker.classList.add('is-removed'));
+        });
+    }
+
+            // --- 스펙트럼 바 (전체 스크롤 길이에 비례) ---
+    const spectrum = document.getElementById('spectrum');
+    const spectrumThumb = spectrum ? spectrum.querySelector('.spectrum-thumb') : null;
+    let spectrumDragging = false;
+
+    function getMaxScroll() {
+        if (!imgScrollWrapper) return 0;
+        return Math.max(imgScrollWrapper.scrollWidth - imgScrollWrapper.clientWidth, 0);
+    }
+
+    function setSpectrumThumb(fraction) {
+        if (spectrumThumb) spectrumThumb.style.left = `${fraction * 100}%`;
+    }
+
+    // 현재 스크롤 위치를 원의 위치에 반영
+    function syncSpectrumToScroll() {
+        if (!spectrum || spectrumDragging || isMobile()) return;
+        const max = getMaxScroll();
+        setSpectrumThumb(max > 0 ? imgScrollWrapper.scrollLeft / max : 0);
+    }
+
+    // 기울어진 바를 기준으로 마우스 위치를 0~1 비율로 변환
+    function getSpectrumFraction(e) {
+        const rect = spectrum.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        const t = getComputedStyle(spectrum).transform;
+        const m = t && t !== 'none' ? new DOMMatrixReadOnly(t) : new DOMMatrixReadOnly();
+        const scale = Math.hypot(m.a, m.b) || 1;
+        const along = (e.clientX - cx) * (m.a / scale) + (e.clientY - cy) * (m.b / scale);
+        return Math.min(Math.max(along / spectrum.offsetWidth + 0.5, 0), 1);
+    }
+
+    // 원 위치와 같은 비율의 지점으로 화면 이동
+    function moveSpectrum(e, smooth) {
+        const fraction = getSpectrumFraction(e);
+        setSpectrumThumb(fraction);
+        imgScrollWrapper.scrollTo({
+            left: fraction * getMaxScroll(),
+            behavior: smooth ? 'smooth' : 'auto'
+        });
+    }
+
+    function endSpectrumDrag() {
+        if (!spectrumDragging) return;
+        spectrumDragging = false;
+        spectrum.classList.remove('is-dragging');
+    }
+
+    function initSpectrum() {
+        if (!spectrum || !imgScrollWrapper) return;
+
+        spectrum.addEventListener('pointerdown', (e) => {
+            if (isMobile()) return;
+            e.preventDefault();
+            spectrumDragging = true;
+            spectrum.classList.add('is-dragging');
+            spectrum.setPointerCapture(e.pointerId);
+            moveSpectrum(e, true);   // 클릭한 지점까지는 부드럽게 이동
+        });
+
+        spectrum.addEventListener('pointermove', (e) => {
+            if (spectrumDragging) moveSpectrum(e, false);   // 끄는 동안은 즉시 따라감
+        });
+
+        spectrum.addEventListener('pointerup', endSpectrumDrag);
+        spectrum.addEventListener('pointercancel', endSpectrumDrag);
+
+        imgScrollWrapper.addEventListener('scroll', syncSpectrumToScroll);
+        window.addEventListener('resize', () => requestAnimationFrame(syncSpectrumToScroll));
+        syncSpectrumToScroll();
     }
 
     // --- 13. 버튼 이벤트 ---
@@ -830,6 +1006,8 @@ function createMobileNavButtons() {
     createMobileProjectFeed();
     initButtonEvents();
     initMenuOverlayEvents();
+    initSticker();
+    initSpectrum();
     runLayout();
     updateProjectText(0);
     window.addEventListener('resize', runLayout);
