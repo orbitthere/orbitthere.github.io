@@ -70,7 +70,7 @@ The decorations that obscure the text are inspired by Roland Barthes's concept o
 <span class="ko-text">각각의 포스터는 동일한 텍스트를 다른 형태로 표현하는 과정을 통해 포스터의 기반이 되는 사고를 발전시킨다. 텍스트는 계속 추가되며, 형태의 목적에 따라 내용의 역할도 지속적으로 달라진다. 포스터를 구성하는 순수 디자인 요소는 내용에 앞서는 위계를 가진다.</span>
         
 <span class="ko-text">글자를 가리는 장식은 롤랑 바르트의 제노-노래(geno-song)의 개념에 착안한다.</span>`,
-            media: ["/img/styleposter/style_7-1.jpg", "/img/styleposter/style_7-2.jpg", "/img/styleposter/style_7-3.jpg"],
+            media: ["/img/styleposter/style_7-1.jpg", "/img/styleposter/style_7-2.jpg", "/img/styleposter/style_7-3.jpg", "/img/styleposter/style_7-4.jpg"],
         },
         {
             title: "post syntax poster 6",
